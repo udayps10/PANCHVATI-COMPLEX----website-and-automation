@@ -1,0 +1,15 @@
+/* Panchvati global base styles — Montserrat brand typography */
+:root {
+  font-family: 'Montserrat', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: auto; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+#root { min-height: 100vh; width: 100%; }
+button, input, textarea, select { font: inherit; }
+img, video { max-width: 100%; }
