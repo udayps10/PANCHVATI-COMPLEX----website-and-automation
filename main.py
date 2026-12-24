@@ -32,13 +32,13 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", "https://panchvaticomplex.website", "https://www.panchvaticomplex.website"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-n8n = os.getenv("n8n", "YOUR_N8N_WEBHOOK_URL")
+n8n = os.getenv("n8n", "https://n8n.udaycodes.site/form/bc91a7ba-8384-40d8-a443-3c967fc2065c")
 
 
 class FormData(BaseModel):

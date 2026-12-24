@@ -267,7 +267,7 @@ function EnquiryModal({ open, onClose, mode, onFloorPlanAccess }) {
                             {!isFloorPlan && (
                                 <label>
                                     Phone number
-                                    <input name="phone" type="tel" placeholder="Your 10-digit mobile number" autoComplete="tel" pattern="[0-9+() -]{10,16}" required />
+                                    <input name="phone" type="tel" placeholder="Your 10-digit mobile number" autoComplete="tel" pattern="[0-9+()\- ]{10,16}" required />
                                 </label>
                             )}
                             <label>
